@@ -1,1 +1,1 @@
-[Try it out](testing)
+[Try it out](https://github.com/FirstLegoLeague/fllscoring/wiki/Testing)
