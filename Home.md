@@ -1,1 +1,1 @@
-Welcome to the fllscoring wiki!
+[Try it out](testing)
