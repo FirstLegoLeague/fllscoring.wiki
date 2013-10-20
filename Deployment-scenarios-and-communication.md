@@ -70,3 +70,6 @@ Scoring takes place on multiple devices, hence ranking cannot be achieved withou
 ###Open questions
 
 - the device need to be able to get data from and to the central computer. It needs to get a hold of the central ip address / dns to do that. Multicast or manual entry are the current options.
+
+
+(images created on http://draw.io)
