@@ -7,7 +7,7 @@ We currently identify 5 different deployment scenarios
 - only one (mobile) device 
 - internet connection at least before and after the tournament
 
-Open questions
+###Open questions
 
 - Do we need to provide a hosted service for providing field definitions, generating printable forms and such?
 
@@ -21,7 +21,7 @@ Open questions
 
 The field definitions, team definition can be loaded from the central computer (which arrive there by any means: usb, network or manual entry). Also, the central computer can be used for printing and distributing results. Shared network may also be achieved via cable. Final ranking is available on the device during tournament, so no reliable network is necessary.
 
-Open questions
+###Open questions
 
 - the device need to be able to get data from and to the central computer. It needs to get a hold of the central ip address / dns to do that. Multicast or manual entry are the current options.
 
@@ -35,7 +35,7 @@ Open questions
 
 Same as 2., but the two communicate via the internet instead of local network.
 
-Open questions
+###Open questions
 
 - the device need to be able to get data from and to the central computer. This cannot be done by the same means as 2., since the two are on different networks. Do we need to provide a hosted service to be able to connect the two?
 
@@ -50,7 +50,7 @@ Open questions
 
 Scoring takes place on multiple devices, hence ranking cannot be achieved without them communicating. 
 
-Open questions
+###Open questions
 
 - the devices need to be able to get data from and to the central computer. This cannot be done by the same means as 2., since the two are on different networks. Do we need to provide a hosted service to be able to connect the two? 
 - Do we need to provide a hosted service for providing field definitions, generating printable forms and such if a central computer is not available?
@@ -66,5 +66,7 @@ Open questions
 The field definitions, team definition can be loaded from the central computer (which arrive there by any means: usb, network or manual entry). Also, the central computer can be used for printing and distributing results.
 
 Scoring takes place on multiple devices, hence ranking cannot be achieved without them communicating. 
+
+###Open questions
 
 - the device need to be able to get data from and to the central computer. It needs to get a hold of the central ip address / dns to do that. Multicast or manual entry are the current options.
