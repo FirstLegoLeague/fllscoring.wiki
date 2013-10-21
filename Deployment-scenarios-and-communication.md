@@ -10,9 +10,9 @@ We currently identify 5 different deployment scenarios
 ###Open questions
 
 - Do we need to provide a hosted service for providing field definitions, generating printable forms and such?
-
+<pre>
     I think a hosted service, i.e. presented/interaction through a website would be a great service. We could use this to offer the software, support and additional services. However I think we should start to setup this up only after the season. A final small remark: we should be careful creating a single point of failure.
-
+</pre>
 ## 2. 1 device + central computer connected
 
 ![2](http://s14.postimg.org/k4e00grch/image.jpg)
