@@ -3,9 +3,9 @@ We currently identify 5 different deployment scenarios
 ## 1. Single device
 
 ###Description
-Referees use a single device to score the games. The device contains both the (functions of) central application (administration) and the referee interface (score sheet).
-
 **Tournament**: A small tournament, with 1 set of tables, no connectivity
+
+Referees use a single device to score the games. The device contains both the (functions of) central application (administration) and the referee interface (score sheet).
 
 ![1](http://s23.postimg.org/60t3v9gdj/image.jpg)
 
