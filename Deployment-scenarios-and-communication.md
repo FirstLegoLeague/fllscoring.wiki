@@ -2,8 +2,13 @@ We currently identify 5 different deployment scenarios
 
 ## 1. Single device
 
+###Description
+Referees use a single device to score the games. The device contains both the (functions of) central application (administration) and the referee interface (score sheet). 
+** Tournament **: A small tournament, with 1 set of tables, no connectivity
+
 ![1](http://s23.postimg.org/60t3v9gdj/image.jpg)
 
+###Equipment setup
 - only one (mobile) device 
 - internet connection at least before and after the tournament
 
@@ -11,13 +16,20 @@ We currently identify 5 different deployment scenarios
 
 - Do we need to provide a hosted service for providing field definitions, generating printable forms and such?
 <pre>
-    I think a hosted service, i.e. presented/interaction through a website would be a great service. We could use this to offer the software, support and additional services. However I think we should start to setup this up only after the season. A final small remark: we should be careful creating a single point of failure.
+    I think a hosted service, i.e. presented/interaction through a website would be a great service. We could use this to offer the software, support and additional services. However I think we should start to setup this up only after the season. A final small remark: we should be careful creating a single point of failure. - KM
 </pre>
+
+- Does this scenario also include the 'paper'  based scoring sheet and a manual entry in the central (administration) interface. Next, for me the central application could be either running on a mobile device or a laptop.
 
 ## 2. 1 device + central computer connected
 
+###Description
+
+(please check) A mobile device is used to record the scores, these scores are recorded on a single mobile device. 
+
 ![2](http://s14.postimg.org/k4e00grch/image.jpg)
 
+###Equipment setup
 - only one (mobile) device
 - shared network always at least before and after the tournament
 - no internet (necessarily)
@@ -27,6 +39,7 @@ The field definitions, team definition can be loaded from the central computer (
 ###Open questions
 
 - the device need to be able to get data from and to the central computer. It needs to get a hold of the central ip address / dns to do that. Multicast or manual entry are the current options.
+- What is the exact role of the central computer? Is it used 'live' during the tournament or just and the beginning and the end?
 
 ## 3. 1 device + central computer not connected
 
