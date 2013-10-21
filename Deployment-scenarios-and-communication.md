@@ -94,7 +94,7 @@ Scoring takes place on multiple devices, hence ranking cannot be achieved withou
 ###Description
 **Tournament**: A large tournament, with multiple set of tables, with local connectivity
 
- A mobile device is used to record the scores, these scores are recorded on a single mobile device. The scores are submitted to the central application which is mainly used for dissemination. Ranking is available on the central application.
+Multiple mobile devices are used to record the scores. The scores are submitted to the central application which is mainly used for dissemination. Ranking is available on the central application.
 
 ![5](http://s23.postimg.org/r86hu4oq3/image.jpg)
 
