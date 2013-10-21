@@ -1,4 +1,7 @@
 We currently identify 5 different deployment scenarios
+### General remarks:
+- Where do we leave the paper-based scoring form scenario?
+- How scale able are these setups? Can you switch 'live' during a tournament. Especially scale down in case of troubles. See remark in 4.
 
 ## 1. Single device
 
@@ -25,8 +28,10 @@ Referees use a single device to score the games. The device contains both the (f
 ## 2. 1 device + central computer connected
 
 ###Description
+(please check)
+**Tournament**: A small tournament, with 1 set of tables, with local network (WiFi)
 
-(please check) A mobile device is used to record the scores, these scores are recorded on a single mobile device. 
+ A mobile device is used to record the scores, these scores are recorded on a single mobile device. The scores are submitted to the central application which is mainly used for dissemination. 
 
 ![2](http://s14.postimg.org/k4e00grch/image.jpg)
 
@@ -44,6 +49,11 @@ The field definitions, team definition can be loaded from the central computer (
 
 ## 3. 1 device + central computer not connected
 
+###Description
+**Tournament**: A small tournament, with 1 set of tables, with internet connectivity
+
+ A mobile device is used to record the scores, these scores are recorded on a single mobile device. The scores are submitted to the central application which is mainly used for dissemination. Ranking is available on the central application.
+
 ![3](http://s22.postimg.org/qs7sl1anl/image.jpg)
 
 - only one (mobile device)
@@ -56,7 +66,12 @@ Same as 2., but the two communicate via the internet instead of local network.
 
 - the device need to be able to get data from and to the central computer. This cannot be done by the same means as 2., since the two are on different networks. Do we need to provide a hosted service to be able to connect the two?
 
+<pre> Yes, that would be nice, but I refer to the remarks under 2.1 </pre>
+
 ## 4. Multiple devices
+**Tournament**: A medium tournament, with multiple set of tables, with internet connectivity
+
+Referees all have their own devices, which can interact with the central administration, running on a computer. The central administration provides the input to the devices (which can be live), central also provides the ranking information. 
 
 ![4](http://s24.postimg.org/e5avbals5/image.jpg)
 
@@ -72,7 +87,14 @@ Scoring takes place on multiple devices, hence ranking cannot be achieved withou
 - the devices need to be able to get data from and to the central computer. This cannot be done by the same means as 2., since the two are on different networks. Do we need to provide a hosted service to be able to connect the two? 
 - Do we need to provide a hosted service for providing field definitions, generating printable forms and such if a central computer is not available?
 
+<pre> If the central computer can perform some functions if the connection is lost (ie. printing forms etc)/entering scores manually then I think it should be no problem. Perhaps we should consider how you can 'scale down' to another scenario if the following are lost: (1) internet connectivity, (2) local connectivity, (3) the central application, (4) referee interface
+
 ## 5. Multiple devices plus central, one network
+
+###Description
+**Tournament**: A large tournament, with multiple set of tables, with local connectivity
+
+ A mobile device is used to record the scores, these scores are recorded on a single mobile device. The scores are submitted to the central application which is mainly used for dissemination. Ranking is available on the central application.
 
 ![5](http://s23.postimg.org/r86hu4oq3/image.jpg)
 
@@ -88,5 +110,6 @@ Scoring takes place on multiple devices, hence ranking cannot be achieved withou
 
 - the device need to be able to get data from and to the central computer. It needs to get a hold of the central ip address / dns to do that. Multicast or manual entry are the current options.
 
+<pre> we can also guide the users in this proces, for example creating a 'connection wizard'. For example, that shows the IP of the central application which you can enter directly in the interface of the client. I just don't see end users go 'ipconfig /all' but I do think we can help them through a wizard like approach. Espcially for large tournaments. However good 'error' capturing is important (if it doesn't work provide workable options)
 
 (images created on http://draw.io)
