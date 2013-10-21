@@ -87,7 +87,7 @@ Scoring takes place on multiple devices, hence ranking cannot be achieved withou
 - the devices need to be able to get data from and to the central computer. This cannot be done by the same means as 2., since the two are on different networks. Do we need to provide a hosted service to be able to connect the two? 
 - Do we need to provide a hosted service for providing field definitions, generating printable forms and such if a central computer is not available?
 
-<pre> If the central computer can perform some functions if the connection is lost (ie. printing forms etc)/entering scores manually then I think it should be no problem. Perhaps we should consider how you can 'scale down' to another scenario if the following are lost: (1) internet connectivity, (2) local connectivity, (3) the central application, (4) referee interface
+<pre> If the central computer can perform some functions if the connection is lost (ie. printing forms etc)/entering scores manually then I think it should be no problem. Perhaps we should consider how you can 'scale down' to another scenario if the following are lost: (1) internet connectivity, (2) local connectivity, (3) the central application, (4) referee interface </pre>
 
 ## 5. Multiple devices plus central, one network
 
@@ -110,6 +110,6 @@ Scoring takes place on multiple devices, hence ranking cannot be achieved withou
 
 - the device need to be able to get data from and to the central computer. It needs to get a hold of the central ip address / dns to do that. Multicast or manual entry are the current options.
 
-<pre> we can also guide the users in this proces, for example creating a 'connection wizard'. For example, that shows the IP of the central application which you can enter directly in the interface of the client. I just don't see end users go 'ipconfig /all' but I do think we can help them through a wizard like approach. Espcially for large tournaments. However good 'error' capturing is important (if it doesn't work provide workable options)
+<pre> we can also guide the users in this proces, for example creating a 'connection wizard'. For example, that shows the IP of the central application which you can enter directly in the interface of the client. I just don't see end users go 'ipconfig /all' but I do think we can help them through a wizard like approach. Espcially for large tournaments. However good 'error' capturing is important (if it doesn't work provide workable options) </pre>
 
 (images created on http://draw.io)
