@@ -14,9 +14,9 @@ iOS
 
 A build for iOS can be found here:
 
-http://build.phonegap.com/apps/606039/install/?qr_key=69MFh2fWXhLd4z74eJpu
+http://build.phonegap.com/apps/612508/install/?qr_key=Wk9BoMMnqQDM5pMyurM5&chld=L|1&choe=UTF-8
 
-![Install iOS version](https://chart.googleapis.com/chart?chs=116x116&cht=qr&chl=http://build.phonegap.com/apps/606039/install/?qr_key=69MFh2fWXhLd4z74eJpu&chld=L|1&choe=UTF-8)
+![Install iOS version](https://chart.googleapis.com/chart?chs=150x150&cht=qr&chl=http://build.phonegap.com/apps/612508/install/?qr_key=Wk9BoMMnqQDM5pMyurM5&chld=L|1&choe=UTF-8)
 
 __Note__: before you can install this build, please register at our [Testflight team](http://tflig.ht/HamSal), so we can add your device UDID's. We will sent you an e-mail as soon as we have added your device.
 
