@@ -5,7 +5,7 @@ iOS, Android, Windows phone, webos and symbian
 
 A build for iOS, Android, Windows phone, webos and symbian can be found here:
 
-http://build.phonegap.com/apps/612508/install/?qr_key=Wk9BoMMnqQDM5pMyurM5&chld=L|1&choe=UTF-8
+http://build.phonegap.com/apps/612508/install/
 
 ![Install phone version](https://chart.googleapis.com/chart?chs=150x150&cht=qr&chl=http://build.phonegap.com/apps/612508/install/?qr_key=Wk9BoMMnqQDM5pMyurM5&chld=L|1&choe=UTF-8)
 
