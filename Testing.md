@@ -9,7 +9,7 @@ http://build.phonegap.com/apps/612508/install/?qr_key=Wk9BoMMnqQDM5pMyurM5&chld=
 
 ![Install phone version](https://chart.googleapis.com/chart?chs=150x150&cht=qr&chl=http://build.phonegap.com/apps/612508/install/?qr_key=Wk9BoMMnqQDM5pMyurM5&chld=L|1&choe=UTF-8)
 
-__Note for iOS__: before you can install this build on apply systems, please register at our [Testflight team](http://tflig.ht/HamSal), so we can add your device UDID's. We will sent you an e-mail as soon as we have added your device.
+__Note for iOS__: before you can install this build on apple systems, please register at our [Testflight team](http://tflig.ht/HamSal), so we can add your device UDID's. We will sent you an e-mail as soon as we have added your device.
 
 Desktop
 ---------
