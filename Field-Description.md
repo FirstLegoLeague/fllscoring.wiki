@@ -130,7 +130,9 @@ As an example of a complete challenge file, here is the description for the "Sen
 
     <mission description="Helping Animals">
         <objective id="animals" description="Dog in Base" type="yesno" />
-        <score animals="yes" points="20" />
+        <score points="20">
+            <condition id="animals" value="yes" />
+        </score>
     </mission>
 
     <mission description="Wood work">
