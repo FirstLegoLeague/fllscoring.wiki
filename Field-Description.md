@@ -36,13 +36,18 @@ The "season" element simply documents for which FLL season this is the definitio
 Each "mission" has an attribute "description" for display to the referee and team members. It further contains "objective", "constraint" and "score" elements. All of these appear zero or more times, but in practice almost all missions will contain at least one objective and at least one score.
 
 ```XML
-    <mission description="Flexibility">
-        <objective id="yellowloops" description="Yellow Loops in Base" type="number" min="0" max="2" />
-        <score points="20">
-            <condition id="yellowloops" value="1" />
+    <mission description="Wood work">
+        <objective id="chairbase"  description="Chare Repaired and in Base"     type="yesno" />
+        <objective id="chairtable" description="Chare Repaired and under Table" type="yesno" />
+        <constraint message="Chair cannot be in base AND under the table.">
+            <condition id="chairbase"  value="yes" />
+            <condition id="chairtable" value="yes" />
+        </constraint>
+        <score points="15">
+            <condition id="chairbase"  value="yes" />
         </score>
-        <score points="40">
-            <condition id="yellowloops" value="2" />
+        <score points="25">
+            <condition id="chairtable" value="yes" />
         </score>
     </mission>
 ```
