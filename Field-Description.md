@@ -25,9 +25,27 @@ The field description is provided to the system as an XML file. At the highest l
 
 The "season" element simply documents for which FLL season this is the definition. It has attributes "year" and "description". No strict formatting rules have been specified, as these are only used for display to users.
 
+```XML
+<?xml version="1.0" encoding="utf-8"?>
+<fll>
+    <season year="2012" name="Senior Solutions" />
+```
+
 ## Mission element
 
 Each "mission" has an attribute "description" for display to the referee and team members. It further contains "objective", "constraint" and "score" elements. All of these appear zero or more times, but in practice almost all missions will contain at least one objective and at least one score.
+
+```XML
+    <mission description="Flexibility">
+        <objective id="yellowloops" description="Yellow Loops in Base" type="number" min="0" max="2" />
+        <score points="20">
+            <condition id="yellowloops" value="1" />
+        </score>
+        <score points="40">
+            <condition id="yellowloops" value="2" />
+        </score>
+    </mission>
+```
 
 ### Objective element
 
