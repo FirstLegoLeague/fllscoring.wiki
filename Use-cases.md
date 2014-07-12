@@ -24,7 +24,8 @@ In this mode the referee uses only the app to calculate the score using the scor
 * Set 'empty or default' values for form
 
 ## Local referee mode
-In this mode the referees use the app to record the scores. The data is not trans
+In this mode the referees use the app to record the scores. The data is not transmitted to other devices. This option is suitable for finales with a single devices (optional total scores can be handed over or exported)
+
 **Requirements**
 * Select teams, select rounds, select table, select referee (results form scorekeeper mode)
 * Record the time of submission
@@ -44,6 +45,25 @@ In this mode the referees use the app to record the scores. The data is not tran
 
 **Features**
 * Set 'empty or default' values for form
+* Export scores in excel for import in central app
+* Send scores via email / QR code
+
+##Networked mode
+In this mode the referee app communicates with a (remote) scorekeeper application. In this mode the referee has to sign in. 
+
+**Workflow**
+* Start app
+* Select networked mode
+* Select server
+* Select referee
+* Enter pin-number
+* Enter
+
+
+**Features**
+* Logout / Switch referee
+* Local store / sync (in case of connectivy loss)
+* 
 
 
 
