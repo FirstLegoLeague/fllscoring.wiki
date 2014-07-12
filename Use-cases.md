@@ -27,6 +27,7 @@ In this mode the referee uses only the app to calculate the score using the scor
 
 **Features**
 * Set 'empty or default' values for form
+* Link to rules/mission documents
 
 ## Local referee mode
 In this mode the referees use the app to record the scores. The data is not transmitted to other devices. This option is suitable for finales with a single devices (optional total scores can be handed over or exported)
@@ -74,6 +75,7 @@ In this mode the referee app communicates with a (remote) scorekeeper applicatio
 **Features**
 * Logout / Switch referee
 * Local store / sync (in case of connectivity loss)
+* Call 'head ref' function
 
 #Scorekeeper options
 The scorekeeper interface is used to provide administration options for the tournaments. The scorekeepers application is aimed towards supporting the tournament office in tracking scores. The scorekeeper application needs to be setup in advance (before the tournament) but the data can be modified during the event. This part of the application does not focus on capturing scores, but processing all the incoming data. We define three different modes for this application
@@ -87,6 +89,7 @@ In the standalone mode, the scorekeeper application does not receive its data au
 
 **Requirements**
 * Tournament configuration
+* Score management (publish, add, delete, modify)
 
 **Workflow**
 * Tournament Setup
@@ -98,24 +101,36 @@ In the standalone mode, the scorekeeper application does not receive its data au
 * Tournament run
   * Enter team score: select team -> select round -> enter score
   * Publish scores: set status per score (public or not)
-* Output published results
 
+* Output published results
 
 **Features**
 * Import scores and scoresheets
   * Import via files / email
   * Import via QR
-
 * Export scores
   * HTML output (for beamer)
   * Print output (for MC)
   * Excel output (for judging lite) 
-
+* Optionally, open a scoring form based for input (calculation of score)
+* Set/Provide links to used documents for referees
 
 ##Networked mode
+In the networked mode, the scorekeeper application doubles as the 'server' to which the referee clients can connect. The options are similar as the standalone, 
+
+**Workflow**
+* Start scorekeeper app
+* Configure network access (if applicable)
+* Setup tournament data and password for clients
+
+* Score management
+  * Print score-sheet for specific team for specific round
+  * 
+
 
 
 **Features**
+* Overview of connect clients 
+* Overview of signed-in referees
 * Referee management (name and pin number)
-
-
+* Conflict resolution 
