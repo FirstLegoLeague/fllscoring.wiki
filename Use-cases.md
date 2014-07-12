@@ -28,7 +28,7 @@ In this mode the referees use the app to record the scores. The data is not tran
 * Select teams, select rounds, select table, select referee (results form scorekeeper mode)
 * Record the time of submission
 
-** Workflow**
+**Workflow**
 * Start referee app
 * Select local referee mode
 * Check if setup data is present, if not provide link to scorekeeper mode (referees, teams, tables, rounds)
