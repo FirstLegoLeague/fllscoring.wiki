@@ -7,7 +7,7 @@ Two main user are identified: referees and scorekeepers.
 When starting the app in 'Referee' mode, the referees can choose from three different scenarios:
 ## Calculator mode
 In this mode the referee uses only the app to calculate the score using the scoresheet. In this scenario there is always the need for paper forms, in order to trace back scores. This mode is only intended to calculate scores from paper forms. It is the most basic operational mode and does not transfer scores to other devices and does not store them for future use.
-** Requirements **
+**Requirements**
 * No need to select team, round, referee, etc
 * Empty form
 * No signature required
