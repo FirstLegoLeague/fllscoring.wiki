@@ -4,7 +4,8 @@ Related to the description of the [different modes](https://github.com/FirstLego
 Two main user are identified: referees and scorekeepers.
 
 #Referee options
-When starting the app in 'Referee' mode, the referees can choose from three different scenarios:
+When starting the app in 'Referee' mode, the referees can choose from three different scenarios: calculator mode, standalone (local) mode and networked mode. Every mode is designed to be used by a referee while standing near the competition tables. The focus of this mode is the referee workflow in accordance with the common practices and rules of the FLL. This seperate from the administration (scorekeeping) functions, described in the section below. For some functions first options have to been set using the scorekeeper interface.
+
 ## Calculator mode
 In this mode the referee uses only the app to calculate the score using the scoresheet. In this scenario there is always the need for paper forms, in order to trace back scores. This mode is only intended to calculate scores from paper forms. It is the most basic operational mode and does not transfer scores to other devices and does not store them for future use.
 
@@ -41,7 +42,8 @@ In this mode the referees use the app to record the scores. The data is not tran
   * Fill form
   * Press submit button
   * Present summary (score, team, referee, time, table)
-  * Sign form if okay, if not adapt (signature will be removed
+  * Sign form if okay, if not adapt (signature will be removed)
+  * Store form and scores locally
 
 **Features**
 * Set 'empty or default' values for form
@@ -57,13 +59,19 @@ In this mode the referee app communicates with a (remote) scorekeeper applicatio
 * Select server
 * Select referee
 * Enter pin-number
-* Enter
-
+* Per match:
+  * Select team, round, table
+  * Fill form
+  * Press submit button
+  * Present summary (score, team, referee, time, table)
+  * Sign form if okay, if not adapt (signature will be removed
+  * Submit form and scores to scorekeeper interface
 
 **Features**
 * Logout / Switch referee
-* Local store / sync (in case of connectivy loss)
-* 
+* Local store / sync (in case of connectivity loss)
+
+#Scorekeeper options
 
 
 
