@@ -93,7 +93,7 @@ In the standalone mode, the scorekeeper application does not receive its data au
 
 **Workflow**
 * Tournament Setup
-  * Enter tournament metadata (name, date, organizations)
+  * Enter tournament metadata (name, date, organizer)
   * Enter team-list (manual or import)
   * Enter number of tables and names
   * Enter Referees (names)
