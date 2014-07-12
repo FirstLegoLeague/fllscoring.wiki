@@ -13,11 +13,13 @@ In this mode the referee uses only the app to calculate the score using the scor
 * Empty form
 * No signature required
 * Resulting score is noted on a paper form.
+
 ** Workflow **
 * Start referee app
 * Select calculator mode
 * Empty form with 'live' calculation
 * Reset form
+
 **Features**
 * Set 'empty or default' values for form
 
