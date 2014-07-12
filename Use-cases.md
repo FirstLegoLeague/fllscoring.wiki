@@ -8,6 +8,8 @@ Two main user are identified: referees and scorekeepers. Referees are the volunt
 #Referee options
 When starting the app in 'Referee' mode, the referees can choose from three different scenarios: calculator mode, standalone (local) mode and networked mode. Every mode is designed to be used by a referee while standing near the competition tables. The focus of this mode is the referee workflow in accordance with the common practices and rules of the FLL. This seperate from the administration (scorekeeping) functions, described in the section below. For some functions first options have to been set using the scorekeeper interface.
 
+**Note** The referee app/interface will mainly be used on portable devices (tablets and phones)
+
 ## Calculator mode
 In this mode the referee uses only the app to calculate the score using the scoresheet. In this scenario there is always the need for paper forms, in order to trace back scores. This mode is only intended to calculate scores from paper forms. It is the most basic operational mode and does not transfer scores to other devices and does not store them for future use.
 
