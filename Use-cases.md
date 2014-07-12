@@ -14,7 +14,7 @@ In this mode the referee uses only the app to calculate the score using the scor
 * No signature required
 * Resulting score is noted on a paper form.
 
-** Workflow **
+**Workflow**
 * Start referee app
 * Select calculator mode
 * Empty form with 'live' calculation
