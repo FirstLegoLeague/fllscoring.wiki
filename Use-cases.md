@@ -2,8 +2,6 @@ Related to the description of the [different modes](https://github.com/FirstLego
 
 # Users
 Two main user are identified: referees and scorekeepers.
-## Referees
-Referees are present at table 
 
 #Referee options
 When starting the app in 'Referee' mode, the referees can choose from three different scenarios:
