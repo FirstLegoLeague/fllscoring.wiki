@@ -116,18 +116,18 @@ In the standalone mode, the scorekeeper application does not receive its data au
 * Set/Provide links to used documents for referees
 
 ##Networked mode
-In the networked mode, the scorekeeper application doubles as the 'server' to which the referee clients can connect. The options are similar as the standalone, 
+In the networked mode, the scorekeeper application doubles as the 'server' to which the referee clients can connect. The options are similar as the standalone, but in addition contain
+
+**Requirements** 
+* Networked communication
+* Client/referee management
 
 **Workflow**
 * Start scorekeeper app
 * Configure network access (if applicable)
 * Setup tournament data and password for clients
-
 * Score management
   * Print score-sheet for specific team for specific round
-  * 
-
-
 
 **Features**
 * Overview of connect clients 
