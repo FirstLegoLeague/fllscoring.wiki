@@ -1,7 +1,9 @@
 Related to the description of the [different modes](https://github.com/FirstLegoLeague/fllscoring/wiki/Deployment-scenarios-and-communication) of the application, we identify several use cases. This page describes the use of the applications for these use cases. 
 
 # Users
-Two main user are identified: referees and scorekeepers.
+Two main user are identified: referees and scorekeepers. Referees are the volunteers present at the tables, working with the teams to capture the information from the robot game at the end of the match. The scorekeepers are the administrators responsible for the overall tournament scores, including the the administration of the teams, referees and tables. 
+
+**Note** Even if scorekeepers and referees are defined differently here, they can in fact be the same person. For example in smaller tournaments the scorekeeper can also be the (head) referee. Several examples and cases have to be developed and described in HOWTO's and manuals to guide the users in the selection and setup of the apps to fit their needs. 
 
 #Referee options
 When starting the app in 'Referee' mode, the referees can choose from three different scenarios: calculator mode, standalone (local) mode and networked mode. Every mode is designed to be used by a referee while standing near the competition tables. The focus of this mode is the referee workflow in accordance with the common practices and rules of the FLL. This seperate from the administration (scorekeeping) functions, described in the section below. For some functions first options have to been set using the scorekeeper interface.
@@ -72,9 +74,9 @@ In this mode the referee app communicates with a (remote) scorekeeper applicatio
 * Local store / sync (in case of connectivity loss)
 
 #Scorekeeper options
+The scorekeeper interface
 
-
-
+**Note** the administration does not include scheduling options.  
 
 
 
