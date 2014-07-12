@@ -6,7 +6,7 @@ Two main user are identified: referees and scorekeepers. Referees are the volunt
 **Note** Even if scorekeepers and referees are defined differently here, they can in fact be the same person. For example in smaller tournaments the scorekeeper can also be the (head) referee. Several examples and cases have to be developed and described in HOWTO's and manuals to guide the users in the selection and setup of the apps to fit their needs. 
 
 #Referee options
-When starting the app in 'Referee' mode, the referees can choose from three different scenarios: calculator mode, standalone (local) mode and networked mode. Every mode is designed to be used by a referee while standing near the competition tables. The focus of this mode is the referee workflow in accordance with the common practices and rules of the FLL. This seperate from the administration (scorekeeping) functions, described in the section below. For some functions first options have to been set using the scorekeeper interface.
+When starting the app in 'Referee' mode, the referees can choose from three different scenarios: calculator mode, standalone (local) mode and networked mode. Every mode is designed to be used by a referee while standing near the competition tables. The focus of this mode is the referee workflow in accordance with the common practices and rules of the FLL. This separate from the administration (scorekeeping) functions, described in the section below. For some functions first options have to been set using the scorekeeper interface.
 
 **Note** The referee app/interface will mainly be used on portable devices (tablets and phones)
 
@@ -76,9 +76,46 @@ In this mode the referee app communicates with a (remote) scorekeeper applicatio
 * Local store / sync (in case of connectivity loss)
 
 #Scorekeeper options
-The scorekeeper interface
+The scorekeeper interface is used to provide administration options for the tournaments. The scorekeepers application is aimed towards supporting the tournament office in tracking scores. The scorekeeper application needs to be setup in advance (before the tournament) but the data can be modified during the event. This part of the application does not focus on capturing scores, but processing all the incoming data. We define three different modes for this application
 
-**Note** the administration does not include scheduling options.  
+**Note** The administration does not include scheduling options.  
 
+**Note** The scorekeeper app will mainly be used on pc (desktop, laptop) environments.
+
+##Standalone 
+In the standalone mode, the scorekeeper application does not receive its data automatically but rather through manual input. 
+
+**Requirements**
+* Tournament configuration
+
+**Workflow**
+* Tournament Setup
+  * Enter tournament metadata (name, date, organizations)
+  * Enter team-list (manual or import)
+  * Enter number of tables and names
+  * Enter Referees (names)
+  * Rounds (number of practice matches, number of real matches, number of finales)
+* Tournament run
+  * Enter team score: select team -> select round -> enter score
+  * Publish scores: set status per score (public or not)
+* Output published results
+
+
+**Features**
+* Import scores and scoresheets
+  * Import via files / email
+  * Import via QR
+
+* Export scores
+  * HTML output (for beamer)
+  * Print output (for MC)
+  * Excel output (for judging lite) 
+
+
+##Networked mode
+
+
+**Features**
+* Referee management (name and pin number)
 
 
