@@ -5,7 +5,8 @@ Please add your contribution to this page for dissemination purposes. Please add
 * Interesting info
 * Technical info
 ***
-**Example:XML**
+
+**Example: Mission files**
 We have defined a way to describe the missions and challenges in a way that our software can understand and process. Using XML you can define the missions, scores and descriptions, it is even 'readable', check out this example:.....
 
 The advantage is that now you can easily translate the missions and can present the scoring form in your own language to the teams during your event. This standard also allows you to switch between different challenges without change the software. You can even create your own challenges (if you know XML) and use the scoring software.
