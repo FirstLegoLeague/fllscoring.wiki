@@ -52,7 +52,10 @@ Status (updated 2014-07-30):
 - in progress (not yet pushed to Github): Angular services have been created for storing stages and scores, unit tests have been updated and expanded, automatic ranking computation in progress, not all tests pass yet.
 - major remaining items (after in-progress changes have been pushed): display of validation errors, editing of scores, publish functionality.
 
-**User interface**
+***
+
+User interface
+====================
 _Sander Leemans_
 
 The user interface is the part of the application the users see and work with. Several use cases have been identified (see other parts of this site). Several devices (pc, mac, iPhone, iPad, Android, Windows Phone) were considered, such that for instance referees easily fill in the scores using a tablet, the administration easily manage teams on a desktop, and team queuers have quick overviews of match progress.
