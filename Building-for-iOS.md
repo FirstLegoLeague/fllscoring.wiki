@@ -20,4 +20,4 @@ For the iOS build to work, you need a certificate and provisioning profile. To d
 - If all went OK, you can now link the key to your app and you should be good to go
 - Don't forget to uncomment the lines for iOS in `Gruntfile.js`
 
-Finally, run `grunt phonegap`
+Finally, run `grunt phonegap` or `grunt phonegap:ios`
