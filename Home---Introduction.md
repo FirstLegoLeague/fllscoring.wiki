@@ -1,4 +1,10 @@
-[Try it out](https://github.com/FirstLegoLeague/fllscoring/wiki/Testing)
+
+#Try it out
+* To view as a webapplication (cross platform, cross device): (http://fllscoring.cloudapp.net/) (login: fll, pass: lego)
+* To install on a mobile device (https://github.com/FirstLegoLeague/fllscoring/wiki/Testing)
+
+## Current development status
+The IDs refer to the issues numbers in the issue [tracker](https://github.com/FirstLegoLeague/fllscoring/issues)
 
 | Category                       	| Requirement                                                     	| Status      	| Issue link        	| Notes                                                                                                                     	|
 |--------------------------------	|-----------------------------------------------------------------	|-------------	|-------------------	|---------------------------------------------------------------------------------------------------------------------------	|
