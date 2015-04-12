@@ -8,6 +8,8 @@
 
 * **[Communication](https://github.com/FirstLegoLeague/fllscoring/wiki/Deployment-scenarios-and-communication)** Description of the different deployments scenarios that the application should be able to support. 
 
+* **[Use cases](https://github.com/FirstLegoLeague/fllscoring/wiki/Use-cases)** Defines the various use cases based on the scenarios and requirements
+
 * **[Missions and scoring data](https://github.com/FirstLegoLeague/fllscoring/wiki/Field-Description)** Described the XML standard used to define the missions so the application can be re-used and the missions translated.
 
 * **[Workflows](https://github.com/FirstLegoLeague/fllscoring/blob/master/docs/user_interface/interaction.md)** Describes the various workflows to support tournament organizers along with mock-ups of the user interface
