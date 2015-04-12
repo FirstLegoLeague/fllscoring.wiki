@@ -1,4 +1,11 @@
+Welcome the FLL Scoring application. This page should give you a quick overview of the current status of the FLL scoring application, its purpose and the requirements set for it. You can check out these places for more details:
+
+* **[Repo](https://github.com/FirstLegoLeague/fllscoring)** The files of the project. You can also download them in a [zip-file](https://github.com/FirstLegoLeague/fllscoring/archive/master.zip).
+* **[Issue tracker](https://github.com/FirstLegoLeague/fllscoring/issues)** The overview of the current issues and requests. 
+* **[Wiki](https://github.com/FirstLegoLeague/fllscoring/wiki)** Our wiki used for documentation, with a [Features list]https://github.com/FirstLegoLeague/fllscoring/wiki/Feature-list listing contributions from the developers to the various modules
+
 ## Try it out
+* View the current [screenshots](https://github.com/FirstLegoLeague/fllscoring/blob/master/docs/user_interface/currentStatus.md)
 * To view as a webapplication (easiet, works cross platform  and cross device): (http://fllscoring.cloudapp.net/) (login: fll, pass: lego)
 * To install on a mobile device (https://github.com/FirstLegoLeague/fllscoring/wiki/Testing)
 
