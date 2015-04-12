@@ -2,17 +2,15 @@
 * To view as a webapplication (easiet, works cross platform  and cross device): (http://fllscoring.cloudapp.net/) (login: fll, pass: lego)
 * To install on a mobile device (https://github.com/FirstLegoLeague/fllscoring/wiki/Testing)
 
-## Architecture / Requirements
+## Architecture / Requirements / Standards
 
-### Functionality 
+* **[Project and functional requirements](https://github.com/FirstLegoLeague/fllscoring/blob/master/docs/proposal/Scoring%20System%20project%20proposal-v2.pdf)** Outline of the different functions and features that the scoring application should support along with project outline
 
-### Scoring data
+* **[Communication](https://github.com/FirstLegoLeague/fllscoring/wiki/Deployment-scenarios-and-communication)** Description of the different deployments scenarios that the application should be able to support. 
 
-### Workflows
+* **[Missions and scoring data](https://github.com/FirstLegoLeague/fllscoring/wiki/Field-Description)** Described the XML standard used to define the missions so the application can be re-used and the missions translated.
 
-
-
-
+* **[Workflows](https://github.com/FirstLegoLeague/fllscoring/blob/master/docs/user_interface/interaction.md)** Describes the various workflows to support tournament organizers along with mock-ups of the user interface
 
 ## Current development status
 The IDs refer to the issues numbers in the issue [tracker](https://github.com/FirstLegoLeague/fllscoring/issues)
